@@ -1,16 +1,16 @@
-# 📡 Téléinfo Socket - Lecture Compteur Linky
+# Téléinfo Socket - Lecture Compteur Linky
 
 Un script Python simple pour se connecter à un module Téléinfo (TicTac, ESP32, etc.) via socket TCP et récupérer les informations du compteur Linky.
 
 ---
 
-## 🎯 Objectif
+## Objectif
 
 Récupérer automatiquement le **numéro de série** du compteur (étiquette `ADCO`) en se connectant au port 2300 du module Téléinfo.
 
 ---
 
-## 📁 Structure du projet
+## Structure du projet
 
 ```
 teleinfo/
@@ -21,7 +21,7 @@ teleinfo/
 
 ---
 
-## 🚀 Comment utiliser
+## Comment utiliser
 
 ### 1. Modifier l'IP
 Ouvre le fichier `git/Demo_socket.py` et change l'adresse IP :
@@ -45,7 +45,7 @@ Numéro de série : 12345678901234
 
 ---
 
-## 📋 Code principal
+## Code principal
 
 ```python
 import socket
@@ -75,7 +75,7 @@ except Exception as e:
 
 ---
 
-## 🛠 Améliorations possibles
+## Améliorations possibles
 
 - Lire en continu (boucle infinie)
 - Récupérer toutes les données (PAPP, BASE, HCHP, etc.)
@@ -85,13 +85,9 @@ except Exception as e:
 
 ---
 
-## 📝 Informations
+## Informations
 
 - **Langage** : Python
 - **Protocole** : TCP Socket
 - **Port** : 2300 (standard Téléinfo WiFi)
 - **Auteur** : Sxixn
-
----
-
-⭐ N'hésite pas à mettre une étoile si ce projet t'aide !
